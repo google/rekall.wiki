@@ -9,7 +9,7 @@ There is currently a mailing list available rekall-discuss@googlegroups.com
 Rekall documentation can be found at the Documentation Page.
 
 ## Downloads
-Downloads are available at the [Download Pages](http://downloads.rekall.googlecode.com/git/index.html).
+Downloads are available at the [Download Pages](http://www.rekall-forensics.com/downloads.html).
 
 ## Source
 Browse the annotated source code Here.
